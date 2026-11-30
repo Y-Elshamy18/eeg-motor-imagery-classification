@@ -1,0 +1,14 @@
+processed/
+*.npz
+*.zip
+*.pth
+*.pt
+*.fif
+*.mat
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+mne_data/
+MNE-data/
