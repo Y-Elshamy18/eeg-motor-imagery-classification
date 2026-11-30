@@ -1,6 +1,5 @@
 # EEG Motor Imagery Classification with EEGNet
 
-**Team Pyroptosis — Youssef Elshamy, Machi Merkle, Rachel Punter**
 
 ## Overview
 
@@ -16,7 +15,7 @@ The preprocessing pipeline includes:
 - Independent component analysis (ICA) for removal of EOG-related components, fitted per recording.
 - Four-second motor imagery epochs with 22 EEG channels.
 - Resampling to 120 Hz (480 samples per epoch).
-- Rejection of epochs exceeding a 150 µV peak-to-peak threshold.
+- Rejection of epochs exceeding a 150 microV peak-to-peak threshold.
 - Preservation of subject, session, run, and class metadata.
 
 ## Evaluation methodology
