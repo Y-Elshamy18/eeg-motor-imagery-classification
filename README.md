@@ -19,7 +19,7 @@ MS2 asks whether neural patterns learned from some participants transfer to unse
 | `02_preprocessing.ipynb` | Fetch/preprocess recordings and export processed data |
 | `03_Model.ipynb` | MS1 model development and within-subject evaluation |
 | `04_LOSO.ipynb` | MS2 cross-subject evaluation and additional experiments |
-| `requirements.txt` *(if present on your branch)* | Install project-specific Python dependencies |
+| `requirements.txt` | Install project-specific Python dependencies |
 
 ## Reproduce locally: from raw data to results
 
